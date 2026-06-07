@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Ti 💕</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <audio id="musica" src="Eres - Café.mp3" loop></audio>
+
+  <div id="petals-container"></div>
+
+  <!-- Pantalla de inicio para activar audio -->
+  <div id="intro" onclick="iniciar()">
+    <div class="intro-corazon">🩷</div>
+    <h2>Toca para abrir<br>tu sorpresa 💌</h2>
+    <p>— Con todo mi amor —</p>
+  </div>
+
+  <div id="contenido" class="oculto">
+
+    <div class="hero">
+      <div class="titulo-wrap">
+        <h1>Para Siempre</h1>
+        <h1 class="cursiva">Tú y Yo</h1>
+      </div>
+      <div class="corazon">🩷</div>
+      <p class="texto">
+        Cada vez que escucho esta canción,<br>
+        pienso en ti. En tu sonrisa, en tu voz,<br>
+        en cómo haces que todo valga la pena.
+      </p>
+      <p class="firma">— Con todo mi amor 🌹</p>
+
+      <div class="music-bar">
+        <span class="note">♫</span>
+        <div class="bars">
+          <span></span><span></span><span></span>
+          <span></span><span></span>
+        </div>
+        <span class="song-name">Eres · Café</span>
+      </div>
+    </div>
+
+    <!-- Cuadros -->
+    <div class="grid">
+      <div class="card" onclick="mostrarMensaje(0)">
+        <span>🌹</span>
+        <p>Para</p>
+        <small>El amor de mi vida</small>
+      </div>
+      <div class="card" onclick="mostrarMensaje(1)">
+        <span>💫</span>
+        <p>Siempre</p>
+        <small>Juntos, tú y yo</small>
+      </div>
+      <div class="card" onclick="mostrarMensaje(2)">
+        <span>🎶</span>
+        <p>Nuestra canción</p>
+        <small>Eres · Café</small>
+      </div>
+      <div class="card" onclick="mostrarMensaje(3)">
+        <span>🌙</span>
+        <p>Cada noche</p>
+        <small>Pienso en ti</small>
+      </div>
+    </div>
+
+    <p class="footer">Hecho con todo mi amor 🩷</p>
+  </div>
+
+  <!-- Popup -->
+  <div id="overlay" onclick="cerrar()"></div>
+  <div id="popup">
+    <div id="popup-emoji"></div>
+    <h2 id="popup-titulo"></h2>
+    <p id="popup-mensaje"></p>
+    <button onclick="cerrar()">Cerrar 💕</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
